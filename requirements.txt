@@ -1,0 +1,8 @@
+Appium-Python-Client==3.1.0
+Pillow==11.3.0
+chromadb==1.0.15
+loguru==0.7.2
+networkx==3.5
+omegaconf==2.3.0
+openai>=1.0.0
+selenium==4.15.0

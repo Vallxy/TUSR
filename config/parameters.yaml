@@ -1,0 +1,3 @@
+Parameters:
+  max_repair_try: 1
+  action_sleep_interval: 3

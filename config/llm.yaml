@@ -1,0 +1,6 @@
+Openai:
+  api-key: 'YOUR KEY HERE'
+  model: 'gpt-5'
+  proxy: 'no'
+
+

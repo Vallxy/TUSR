@@ -1,0 +1,309 @@
+App:
+  A2DP:
+    app_name: 'A2DP'
+    app_old_version: '2.12.4'
+    app_new_version: '2.13.0.4'
+    script_path: './ApkTestScript/A2DP_TestScript.py'
+    old_apk_path: './Apks/A2DP/A2DP_2.12.4.apk'
+    new_apk_path: './Apks/A2DP/A2DP_2.13.0.4.apk'
+    appWaitActivity: 'a2dp.Vol.main'
+    appPackage: 'a2dp.Vol'
+    appActivity: '.main'
+    noReset: True
+    cmd_before: [ ]
+    cmd_after: [ ]
+
+  AnkiDroid:
+    app_name: 'AnkiDroid'
+    app_old_version: '2.6'
+    app_new_version: '2.13.0'
+    script_path: './ApkTestScript/AnkiDroid_TestScript.py'
+    old_apk_path: './Apks/AnkiDroid/AnkiDroid_2.6.apk'
+    new_apk_path: './Apks/AnkiDroid/AnkiDroid_2.13.0.apk'
+    appWaitActivity: 'com.ichi2.anki.*'
+    appPackage: 'com.ichi2.anki'
+    appActivity: '.IntentHandler'
+    noReset: True
+    cmd_before: [ 'adb shell rm -rf /sdcard/AnkiDroid' ]
+    cmd_after: [ 'adb shell rm -rf /sdcard/AnkiDroid' ]
+
+  AntennaPod:
+    app_name: 'AntennaPod'
+    app_old_version: '2.1.3'
+    app_new_version: '2.5.0'
+    script_path: './ApkTestScript/AntennaPod_TestScript.py'
+    old_apk_path: './Apks/AntennaPod/AntennaPod_2.1.3.apk'
+    new_apk_path: './Apks/AntennaPod/AntennaPod_2.5.0.apk'
+    appWaitActivity: 'de.danoeh.antennapod.*'
+    appPackage: 'de.danoeh.antennapod'
+    appActivity: '.activity.SplashActivity'
+    noReset: True
+    cmd_before: [ ]
+    cmd_after: [ ]
+
+  BetterBatteryStats:
+    app_name: 'BetterBatteryStats'
+    app_old_version: '2.3'
+    app_new_version: '2.6'
+    script_path: './ApkTestScript/BetterBatteryStats_TestScript.py'
+    old_apk_path: './Apks/BetterBatteryStats/BetterBatteryStats_2.3.apk'
+    new_apk_path: './Apks/BetterBatteryStats/BetterBatteryStats_2.6.apk'
+    appWaitActivity: 'com.asksven.betterbatterystats.*'
+    appPackage: 'com.asksven.betterbatterystats'
+    appActivity: '.StatsActivity'
+    noReset: True
+    cmd_before: [ ]
+    cmd_after: [ ]
+    old_pre_script: './PreScripts/BetterBatteryStats_OldPreScript.py'
+    new_pre_script: './PreScripts/BetterBatteryStats_NewPreScript.py'
+
+  ConnectBot:
+    app_name: 'ConnectBot'
+    app_old_version: '1.8.6'
+    app_new_version: '1.9.8'
+    script_path: './ApkTestScript/ConnectBot_TestScript.py'
+    old_apk_path: './Apks/ConnectBot/ConnectBot_1.8.6.apk'
+    new_apk_path: './Apks/ConnectBot/ConnectBot_1.9.8.apk'
+    appWaitActivity: 'org.connectbot.*'
+    appPackage: 'org.connectbot'
+    appActivity: '.HostListActivity'
+    noReset: True
+    cmd_before: [ ]
+    cmd_after: [ ]
+    old_pre_script: './PreScripts/ConnectBot_OldPreScript.py'
+
+  DNS66:
+    app_name: 'DNS66'
+    app_old_version: '0.4.1'
+    app_new_version: '0.6.8'
+    script_path: './ApkTestScript/DNS66_TestScript.py'
+    old_apk_path: './Apks/DNS66/DNS66_0.4.1.apk'
+    new_apk_path: './Apks/DNS66/DNS66_0.6.8.apk'
+    appWaitActivity: 'org.jak_linux.dns66.*'
+    appPackage: 'org.jak_linux.dns66'
+    appActivity: '.MainActivity'
+    noReset: False
+    cmd_before: [ ]
+    cmd_after: [ ]
+    old_pre_script: './PreScripts/DNS66_OldPreScript.py'
+    new_pre_script: './PreScripts/DNS66_NewPreScript.py'
+
+  Easy_xkcd:
+    app_name: 'Easy_xkcd'
+    app_old_version: '5.3'
+    app_new_version: '7.3.9'
+    script_path: './ApkTestScript/Easyxkcd_TestScript.py'
+    old_apk_path: './Apks/Easy_xkcd/Easy_xkcd_5.3.apk'
+    new_apk_path: './Apks/Easy_xkcd/Easy_xkcd_7.3.9.apk'
+    appWaitActivity: 'de.tap.easy_xkcd.*'
+    appPackage: 'de.tap.easy_xkcd'
+    appActivity: '.Activities.MainActivity'
+    noReset: True
+    cmd_before: [ ]
+    cmd_after: [ ]
+    new_pre_script: './PreScripts/Easyxkcd_NewPreScript.py'
+
+  GnuCash:
+    app_name: 'GnuCash'
+    app_old_version: '2.0.0'
+    app_new_version: '2.4.0'
+    script_path: './ApkTestScript/GnuCash_TestScript.py'
+    old_apk_path: './Apks/GnuCash/GnuCash_2.0.0.apk'
+    new_apk_path: './Apks/GnuCash/GnuCash_2.4.0.apk'
+    appWaitActivity: 'org.gnucash.android.*'
+    appPackage: 'org.gnucash.android'
+    appActivity: '.ui.account.AccountsActivity'
+    noReset: True
+    cmd_before: [ ]
+    cmd_after: [ ]
+    old_pre_script: './PreScripts/GnuCash_OldPreScript.py'
+    new_pre_script: './PreScripts/GnuCash_NewPreScript.py'
+
+  KeePassDroid:
+    app_name: 'KeePassDroid'
+    app_old_version: '2.0.6.4'
+    app_new_version: '2.5.5'
+    script_path: './ApkTestScript/KeePassDroid_TestScript.py'
+    script_name: 'KeePassDroid_TestScript'
+    old_apk_path: './Apks/KeePassDroid/KeePassDroid_2.0.6.4_Modified.apk'
+    new_apk_path: './Apks/KeePassDroid/KeePassDroid_2.5.5_Modified.apk'
+    appWaitActivity: 'com.keepassdroid.*'
+    appPackage: 'com.android.keepass'
+    appActivity: '.KeePass'
+    noReset: True
+    cmd_before: [ 'adb shell rm -rf /sdcard/keepass' ]
+    cmd_after: [ 'adb shell rm -rf /sdcard/keepass' ]
+
+  Mgit:
+    app_name: 'Mgit'
+    app_old_version: '1.5.1'
+    app_new_version: '1.6.1'
+    script_path: './ApkTestScript/Mgit_TestScript.py'
+    old_apk_path: './Apks/Mgit/Mgit_1.5.1.apk'
+    new_apk_path: './Apks/Mgit/Mgit_1.6.1.apk'
+    appWaitActivity: 'me.sheimi.sgit.*'
+    new_appWaitActivity: 'com.manichord.mgit.*'
+    appPackage: 'com.manichord.mgit'
+    appActivity: 'me.sheimi.sgit.RepoListActivity'
+    new_appActivity: '.repolist.RepoListActivity'
+    noReset: True
+    cmd_before: [ 'adb shell mkdir /sdcard/A',
+                  'adb shell cp -r /sdcard/Download/cs231n.github.io/. /sdcard/A' ]
+    cmd_after: [ 'adb shell rm -rf /sdcard/A' ]
+
+  NetworkMonitor:
+    app_name: 'NetworkMonitor'
+    app_old_version: '1.17.0'
+    app_new_version: '1.32.1'
+    script_path: './ApkTestScript/NetworkMonitor_TestScript.py'
+    old_apk_path: './Apks/NetworkMonitor/NetworkMonitor_1.17.0.apk'
+    new_apk_path: './Apks/NetworkMonitor/NetworkMonitor_1.32.1.apk'
+    appWaitActivity: 'ca.rmen.android.networkmonitor.*'
+    new_appWaitActivity: 'ca.rmen.android.networkmonitor.*'
+    appPackage: 'ca.rmen.android.networkmonitor'
+    appActivity: '.app.main.MainActivity'
+    noReset: True
+    cmd_before: [ ]
+    cmd_after: [ ]
+    new_pre_script: './PreScripts/NetworkMonitor_NewPreScript.py'
+
+  OIFileManager:
+    app_name: 'OIFileManager'
+    app_old_version: '2.0.5'
+    app_new_version: '2.2.1'
+    script_path: './ApkTestScript/OIFileManager_TestScript.py'
+    old_apk_path: './Apks/OIFileManager/OIFileManager_2.0.5.apk'
+    new_apk_path: './Apks/OIFileManager/OIFileManager_2.2.1.apk'
+    appWaitActivity: 'org.openintents.filemanager.*'
+    appPackage: 'org.openintents.filemanager'
+    appActivity: '.FileManagerActivity'
+    noReset: True
+    cmd_before: [ 'adb shell mkdir /sdcard/A',
+                  'adb shell cp -r /sdcard/Download/init01.png /sdcard/A',
+                  'adb shell cp -r /sdcard/Download/init02.png /sdcard/A' ]
+    cmd_after: [ 'adb shell rm -rf /sdcard/A' ]
+    old_pre_script: './PreScripts/OIFileManager_OldPreScript.py'
+    new_pre_script: './PreScripts/OIFileManager_NewPreScript.py'
+
+
+  OpenBikeSharing:
+    app_name: 'OpenBikeSharing'
+    app_old_version: '1.0'
+    app_new_version: '1.10.0'
+    script_path: './ApkTestScript/OpenBikeSharing_TestScript.py'
+    old_apk_path: './Apks/OpenBikeSharing/OpenBikeSharing_1.0.apk'
+    new_apk_path: './Apks/OpenBikeSharing/OpenBikeSharing_1.10.0.apk'
+    appWaitActivity: 'be.brunoparmentier.openbikesharing.app.*'
+    appPackage: 'be.brunoparmentier.openbikesharing.app'
+    appActivity: '.ui.StationsListActivity'
+    new_appActivity: '.activities.StationsListActivity'
+    noReset: True
+    cmd_before: [ ]
+    cmd_after: [ ]
+    old_pre_script: './PreScripts/OpenBikeSharing_OldPreScript.py'
+    new_pre_script: './PreScripts/OpenBikeSharing_NewPreScript.py'
+
+  OpenCamera:
+    app_name: 'OpenCamera'
+    app_old_version: '1.40'
+    app_new_version: '1.49.2'
+    script_path: './ApkTestScript/OpenCamera_TestScript.py'
+    old_apk_path: './Apks/OpenCamera/OpenCamera_1.40.apk'
+    new_apk_path: './Apks/OpenCamera/OpenCamera_1.49.2.apk'
+    appWaitActivity: 'net.sourceforge.opencamera.*'
+    appPackage: 'net.sourceforge.opencamera'
+    appActivity: '.MainActivity'
+    noReset: True
+    cmd_before: [ ]
+    cmd_after: [ ]
+    old_pre_script: './PreScripts/OpenCamera_OldPreScript.py'
+    new_pre_script: './PreScripts/OpenCamera_NewPreScript.py'
+
+  SoundBoard:
+    app_name: 'SoundBoard'
+    app_old_version: '0.91'
+    app_new_version: '0.92'
+    script_path: './ApkTestScript/SoundBoard_TestScript.py'
+    old_apk_path: './Apks/SoundBoard/SoundBoard_0.91.apk'
+    new_apk_path: './Apks/SoundBoard/SoundBoard_0.92.apk'
+    appWaitActivity: 'de.meonwax.soundboard.*'
+    appPackage: 'de.meonwax.soundboard'
+    appActivity: '.MainActivity'
+    noReset: True
+    cmd_before: [ 'adb shell mkdir /sdcard/A',
+                  'adb shell cp /sdcard/Download/sound1.mp3 /sdcard/A' ]
+    cmd_after: [ 'adb shell rm -rf /sdcard/A' ]
+
+  SuperGenPass:
+    app_name: 'SuperGenPass'
+    app_old_version: '2.2.2'
+    app_new_version: '3.0.0'
+    script_path: './ApkTestScript/SuperGenPass_TestScript.py'
+    old_apk_path: './Apks/SuperGenPass/SuperGenPass_2.2.2_Modified.apk'
+    new_apk_path: './Apks/SuperGenPass/SuperGenPass_3.0.0_Modified.apk'
+    appWaitActivity: 'info.staticfree.SuperGenPass.Super_Gen_Pass'
+    appPackage: 'info.staticfree.SuperGenPass'
+    appActivity: '.Super_Gen_Pass'
+    new_appPackage: 'info.staticfree.SuperGenPass.debug'
+    new_appActivity: 'info.staticfree.SuperGenPass.Super_Gen_Pass'
+    noReset: False
+    cmd_before: [ ]
+    cmd_after: [ ]
+
+  Tasks:
+    app_name: 'Tasks'
+    app_old_version: '4.9.14'
+    app_new_version: '6.0'
+    script_path: './ApkTestScript/Tasks_TestScript.py'
+    old_apk_path: './Apks/Tasks/Tasks_4.9.14.apk'
+    new_apk_path: './Apks/Tasks/Tasks_6.0.apk'
+    appWaitActivity: 'com.todoroo.astrid.*'
+    appPackage: 'org.tasks'
+    appActivity: 'com.todoroo.astrid.activity.TaskListActivity'
+    noReset: True
+    cmd_before: [ ]
+    cmd_after: [ ]
+
+  VlilleChecker:
+    app_name: 'VlilleChecker'
+    app_old_version: '3.1.1'
+    app_new_version: '4.5.0'
+    script_path: './ApkTestScript/VlilleChecker_TestScript.py'
+    old_apk_path: './Apks/VlilleChecker/VlilleChecker_3.1.1.apk'
+    new_apk_path: './Apks/VlilleChecker/VlilleChecker_4.5.0.apk'
+    appWaitActivity: 'com.vlille.checker.*'
+    appPackage: 'com.vlille.checker'
+    appActivity: '.ui.HomeActivity'
+    noReset: False
+    cmd_before: [ ]
+    cmd_after: [ ]
+
+  WhoHasMyStuff:
+    app_name: 'WhoHasMyStuff'
+    app_old_version: '1.0.24'
+    app_new_version: '1.0.38'
+    script_path: './ApkTestScript/WhoHasMyStuff_TestScript.py'
+    appWaitActivity: 'de.freewarepoint.whohasmystuff.*'
+    appPackage: 'de.freewarepoint.whohasmystuff'
+    appActivity: '.MainActivity'
+    noReset: True
+    old_apk_path: './Apks/WhoHasMyStuff/WhoHasMyStuff_1.0.24.apk'
+    new_apk_path: './Apks/WhoHasMyStuff/WhoHasMyStuff_1.0.38.apk'
+    cmd_before: [ ]
+    cmd_after: [ ]
+    old_pre_script: './PreScripts/WhoHasMyStuff_OldPreScript.py'
+    new_pre_script: './PreScripts/WhoHasMyStuff_NewPreScript.py'
+
+  WifiAnalyzer:
+    app_name: 'WifiAnalyzer'
+    app_old_version: '1.9.2'
+    app_new_version: '2.1.2'
+    script_path: './ApkTestScript/WiFiAnalyzer_TestScript.py'
+    old_apk_path: './Apks/WifiAnalyzer/WifiAnalyzer_1.9.2.apk'
+    new_apk_path: './Apks/WifiAnalyzer/WifiAnalyzer_2.1.2.apk'
+    appWaitActivity: 'com.vrem.wifianalyzer.*'
+    appPackage: 'com.vrem.wifianalyzer'
+    appActivity: '.SplashActivity'
+    noReset: True
+    cmd_before: [ ]
+    cmd_after: [ ]
